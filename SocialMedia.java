@@ -17,7 +17,9 @@ public class SocialMedia {
     }
 
     public int postsWithLength(int minLength){
+        int count = 0;
         
+        return count;
     }
     
 }
