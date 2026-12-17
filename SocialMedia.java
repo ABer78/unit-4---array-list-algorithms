@@ -48,8 +48,17 @@ public class SocialMedia {
     }
 
     public static void main(String[] args) {
+        System.out.println("=== TESTING SAMPLE1.TXT ===");
         SocialMedia s1 = new SocialMedia("sample1.txt");
-        System.out.println(s1.postsWithLength(25));
+        System.out.println("Posts with at least 50 characters: " + s1.postsWithLength(50));
+        System.out.println("Posts with at least 70 characters: " + s1.postsWithLength(70));
+        System.out.println("Posts with #java: " + s1.postsWithHashtag("#Java"));
+        
+        System.out.println();
+        System.out.println("=== TESTING SAMPLE2.TXT ===");
+        SocialMedia s2 = new SocialMedia("sample2.txt");
+        System.out.println("Posts with at least 80 characters: " + s2.postsWithLength(80));
+        System.out.println("Posts with #marvel: " + s2.postsWithHashtag("#Marvel"));
     }
 
 }
